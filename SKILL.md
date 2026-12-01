@@ -114,7 +114,3 @@ scripts/                  [shared] prototype export service + PRD skeleton + val
 ## Customization
 
 Edit `.agents/workflows/*.md` for project-specific behavior. Edit the bundled files under `assets/workflows/` only when changing the reusable skill template for future installs.
-
-## Skill Source
-
-Installer layout and mechanics are adapted from the upstream project `beautfulmt/PM-K12--skills` (`scripts/initialize.py`, `init.sh`, `init.bat`, `known_hashes.json`, `assets/` layout). Asset content in this repository is the v3.2 workflow (runtime 3.3.0), maintained locally; it is not the upstream v3.1 content.

@@ -137,10 +137,10 @@ python3 scripts/validate_prd.py [需求名]/需求文档/[需求名]-PRD.html
 
 ---
 
-## 来源与版本关系
+## 版本说明
 
-- **安装器形态**（`SKILL.md`、`scripts/initialize.py`、`scripts/init.sh`、`scripts/init.bat`、`scripts/known_hashes.json`、`assets/workflows/`、`assets/scripts/`、`assets/templates/`、`assets/config/` 这套目录与安装/升级策略）参考上游项目 [beautfulmt/PM-K12--skills](https://github.com/beautfulmt/PM-K12--skills) 的安装器实现。
-- **资产内容**来自本地维护的工作流 **v3.2**（`关键点.md` 首行标注；服务运行时 `3.3.0`），**不是**上游安装器里的 v3.1 内容。与上游的差异包括：新增 `feishu_sync.py` 与 `/api/feishu-sync` 飞书并排交付、`prototype-edit-client.js` 编辑写回、`设计规范.md` 设计基线、更完整的 PRD 校验与交互流程图规则。
+- 当前工作流版本 **v3.2**，服务运行时版本 **3.3.0**（`关键点.md` 首行标注运行时基线）。
+- 本版本提供：PRD 骨架与机械校验、业务流程图 / 交互流程图 / 时序图、全文档编辑与撤销重做、双栏原型预览、飞书并排交付（`feishu_sync.py` + `/api/feishu-sync`）、`prototype-edit-client.js` 编辑写回、`设计规范.md` 设计基线。
 - 本仓库是**安装盘**，不含任何具体需求的 PRD、原型、流程图、截图或分享包产物。
 
 ## 仓库结构

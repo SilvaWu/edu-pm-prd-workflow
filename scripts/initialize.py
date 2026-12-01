@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """把 edu-pm-prd-workflow 的资产安装进项目目录——Mac 和 Windows 共用的唯一入口。
 
-安装器形态参考上游 PM-K12--skills 的 scripts/initialize.py（详见 README「来源与版本关系」），
 资产内容来自本仓库 v3.2 的工作流与运行时脚本。
 
 三类文件，三种策略：

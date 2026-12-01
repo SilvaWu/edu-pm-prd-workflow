@@ -1,4 +1,15 @@
+# 运行时产物（安装器也会把同样规则写进目标项目）
 /.pm-workflow/
+/.handoff/
 /scripts/pm-runtime-config.js
 /scripts/.venv/
-/.handoff/
+
+# 本机开发/示例产物，不入库
+/登录设备管理/
+/飞书导入测试.docx
+/飞书粘贴测试-lab.html
+
+# 系统与 Python 缓存
+.DS_Store
+__pycache__/
+*.pyc

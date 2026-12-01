@@ -1,4 +1,11 @@
-* text=auto
+# 换行必须锁死，否则双击入口在对方机器上直接起不来。
+#
+# .bat 锁 CRLF：cmd.exe 对纯 LF 的批处理在 goto / 标签跳转上有已知失败，
+#   而启动入口与 init.bat 全靠 goto 做解释器探测的分支。
+# .command / .sh 锁 LF：带上 CRLF 时 bash 报 `$'\r': command not found`。
+*.bat text eol=crlf
 *.command text eol=lf
 *.sh text eol=lf
-*.bat text eol=crlf
+
+# 其余文本交给 git 自动判定。
+* text=auto

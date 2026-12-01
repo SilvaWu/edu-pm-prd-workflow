@@ -145,7 +145,8 @@ def setup_launcher(root, config, say):
         return
     if ok:
         say("   ✅ 按需启动器已注册：点导出/一键复制全文会自动起服务，无需先双击")
-        say("      空闲时不占进程；不想要就跑 bash scripts/install_launcher.sh --uninstall")
+        say("      启动器空闲时不占进程；服务本体启动后会保持运行")
+        say("      不想要就跑 bash scripts/install_launcher.sh --uninstall")
     else:
         say(f"   ⚠️  按需启动器注册失败（{detail}）")
         say("      不影响导出：双击「启动原型导出服务.command」照常可用。")

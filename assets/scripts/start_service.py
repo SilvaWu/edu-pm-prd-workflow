@@ -57,6 +57,11 @@ def main():
         print("✅ 环境检查通过：Python、playwright、浏览器引擎均可运行")
         return 0
 
+    # README 把 --background 记为「后台启动」这条独立命令；只传它时也应真正启动，
+    # 而不是打印帮助后返回 0（那会让用户以为服务已经起来了）。
+    if args.background:
+        args.serve = True
+
     if not args.serve:
         parser.print_help()
         return 0

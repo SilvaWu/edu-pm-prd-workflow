@@ -60,6 +60,6 @@ ok, detail = pm_launchagent.install(root, config)
 if not ok:
     sys.exit(f"❌ 注册失败：{detail}")
 print(f"✅ 已为本项目注册按需启动器：{detail}")
-print("   空闲时不占进程；点导出时由 launchd 拉起，起完服务自退。")
+print("   启动器空闲时不占进程；点导出时由 launchd 拉起，处理完请求 120 秒后自退。")
 print("   卸载：bash scripts/install_launcher.sh --uninstall")
 PY

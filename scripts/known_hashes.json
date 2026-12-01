@@ -6,6 +6,7 @@
     "c17d93c337bc877c65412935245ce0b5d9993845b113b4b482b2657df96ca1ef"
   ],
   "scripts/start_service.py": [
+    "05d7f8c74a8a8bcfda5842c1e26b40ac9ef4abede997e29a6b4f7fe8ec1ac497",
     "bab9be1746a0356774d4322005f8406c360d1d27dcc603ef3411e0ee1275f2c7"
   ],
   "scripts/prototype_server.py": [
@@ -30,6 +31,7 @@
     "b97572d958784efe177883779675c5071ebf163c67e5760554f6b74fc29c06b4"
   ],
   "scripts/install_launcher.sh": [
+    "46895a32616206e062694f35fd564baaa4a4f199332c127c7709629f8d959b5a",
     "9378d7790c3c7af25887fdb56fac2f5842ce2b40c4f79468b3a3801ca083b4d0"
   ],
   "scripts/启动原型导出服务.command": [

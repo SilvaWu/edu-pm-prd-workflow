@@ -71,6 +71,7 @@ scripts/
 安装器自身还会生成：
 
 - `.pm-workflow/installed.json`：版本号 + 每个已安装文件的 sha256 + 待更新清单（已写入 `.gitignore`，不入库）；
+- `.pm-workflow/runtime.json` 与 `scripts/pm-runtime-config.js`：项目标识、服务端口、启动器端口与访问 token（已 gitignore）；
 - `.handoff/`：会话交接、备份与飞书凭证目录（默认 gitignore）。
 
 ---
@@ -171,7 +172,7 @@ python3 scripts/start_service.py --doctor         # 环境体检（排查问题�
 python3 scripts/start_service.py --check          # 只检查依赖
 ```
 
-macOS 安装时会默认注册按需启动器（launchd socket 激活）：点导出/一键复制全文时服务自动起，空闲时没有常驻进程。不想用可以：
+macOS 安装时会默认注册按需启动器（launchd socket 激活）：首次点导出/一键复制全文时由 launchd 拉起服务，启动器处理完请求后空闲 120 秒自退；服务本体启动后会保持运行，后续导出直接复用。不想用可以：
 
 ```bash
 bash scripts/install_launcher.sh --uninstall
@@ -185,7 +186,7 @@ Windows 双击 `启动原型导出服务.bat` 并保持窗口开着即可快速�
 
 ```bash
 python3 scripts/validate_prd.py [需求名]/需求文档/[需求名]-PRD.html
-# 不带参数时递归校验当前目录下所有 *-PRD.html
+# 不带参数时先扫描 [需求名]/需求文档/*-PRD.html；没有则扫描根目录 *-PRD.html
 ```
 
 只覆盖可机械判定的结构问题（章节独立性、固定表头列数、埋点命名、详细方案 `h3/h4 + section.fn`、四必出块、页面元素五列表、无像素尺寸、章节编号连续性等）；遮挡、字号、配色等视觉问题仍需人工按 `.agents/workflows/edu-pm-prd.md` 的 §4.3 / §4.6 核对。

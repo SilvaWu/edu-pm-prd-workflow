@@ -1,0 +1,27 @@
+{
+  "version": "3.3.0",
+  "files": {
+    "scripts/pm_runtime.py": "f4adda6fc9ba27374867a9f3e37546ff4417dbc2fd8cede4cb1a5678355bf1c5",
+    "scripts/pm_bootstrap.py": "c17d93c337bc877c65412935245ce0b5d9993845b113b4b482b2657df96ca1ef",
+    "scripts/start_service.py": "bab9be1746a0356774d4322005f8406c360d1d27dcc603ef3411e0ee1275f2c7",
+    "scripts/prototype_server.py": "33cf9e7ee04775f50ca19e703aa0e0d1abe8ecd19e8e177a8ecc2d622e353fae",
+    "scripts/prototype_launcher.py": "39cd24cb937dc34ea881a22b626d5a154b3778358b994c8aa70d5990a9d87ad0",
+    "scripts/pm_launchagent.py": "0831852205b67b1356ea269d221f591246058ca881f7be40d04296bf0c3314d0",
+    "scripts/prototype-export-client.js": "e770edf9fb37dda89e69cb3141700a258eb4695e8bc0f551b20bf73894af2eaa",
+    "scripts/validate_prd.py": "b97572d958784efe177883779675c5071ebf163c67e5760554f6b74fc29c06b4",
+    "scripts/install_launcher.sh": "9378d7790c3c7af25887fdb56fac2f5842ce2b40c4f79468b3a3801ca083b4d0",
+    "启动原型导出服务.command": "2569c1d12cc93bff95effcdc60e7c691c0af6e3a800f18cf5337c77ffe916900",
+    "启动原型导出服务.bat": "f9dc7228565026e5a62e526fadf976ddf04aded5e9947b8a0934deaaf881ac42",
+    ".agents/workflows/edu-pm-prd.md": "9abf0bd9590f11d2d0015c5e9509cdbdabb90b0320def5ef10f015e302f98e7e",
+    ".agents/workflows/edu-pm-demand.md": "84eccd162bb87171cad4b960aed21873dc75fdeaab2e53752a26c9feeab41ca6",
+    ".agents/workflows/edu-pm-acceptance.md": "80d7da48008c4ead443dd0e8f7c1265cc34cfc4733de961a2ba0b3c7f33885c9",
+    ".agents/workflows/edu-pm-data-analysis.md": "fd00d59039a975fadf842578e1be927a0ebc16ee682026d22a431591049baf6a",
+    "scripts/prd-content.html": "95e3473f5c4df7bcc064b933b33f2ead64ea875931047d8f56ac50f738527d9a",
+    "scripts/pencil-draw-prompt.md": "137a70a8bffd0da54c2105602df5d4742dd321e0bc473e967ed41f465bc25457",
+    "关键点.md": "e0340756a7c05c383ab5bc5f95824154ce7f4d14e4f16bf069aec6ccb5d762d2",
+    ".mcp.json.example": "179bcb3c892e7627351a0979519e6f4a6b6aef4dfffde5a16b0c38da9611b168",
+    "scripts/prototype-edit-client.js": "2014408e41163b6997d45c4b40f4d6618f19eb11d63ca80abcc82b42db5a469c",
+    "scripts/feishu_sync.py": "b5555dade7ba2998f4f4e1ea3fed272e7f3136107e99ace4d2f739b238514578"
+  },
+  "pending_updates": []
+}

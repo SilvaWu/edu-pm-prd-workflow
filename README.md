@@ -35,6 +35,30 @@ python3 /path/to/edu-pm-prd-workflow/scripts/initialize.py --project .   # Windo
 
 ---
 
+## 虚拟环境用法
+
+安装器与服务脚本都可以在 venv / conda 里运行，要求 Python ≥ 3.9。下列命令在克隆下来的仓库根目录开始执行。
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate                # Windows: .venv\Scripts\activate
+python scripts/initialize.py --project /path/to/your-project
+cd /path/to/your-project
+python scripts/start_service.py --check  # 首次自检
+```
+
+不激活虚拟环境时，把 `python` 换成 venv 里的解释器即可，例如 `.venv/bin/python scripts/initialize.py --project /path/to/your-project`（Windows 为 `.venv\Scripts\python.exe`）。
+
+**依赖范围**：仓库里的 9 个 Python 文件（`scripts/initialize.py` 与 `assets/scripts/` 下的 8 个）中，只有 `prototype_server.py` 用到 playwright，且是在函数内懒加载；其余文件只依赖标准库。仓库不需要 `requirements.txt`：脚本会自建共享 venv（macOS 为 `~/Library/Application Support/pm-workflow/venv`），固定安装 `playwright==1.60.0`，并用该共享 venv 的解释器启动服务进程。
+
+**三点须知**
+
+- 自己的 venv 隔离对服务进程不生效：共享 venv 路径由 `Path.home()` 推导并写死，没有环境变量可改；共享 venv 自身包含运行所需依赖，不需要额外装包。
+- macOS 常驻启动器如果在 venv 内被调用，会故意改用系统 `python3`：避免 venv 被重建后 launchd 里的路径失效。它只运行标准库代码，不影响导出。
+- 脚本 shebang 是 `#!/usr/bin/env python3`，只有直接执行脚本（如 `./scripts/start_service.py`）时才由系统环境选择解释器；用 `python scripts/...` 时用的就是当前 shell 里的解释器。
+
+---
+
 ## 装出来是什么
 
 安装到目标项目根目录的文件（仅创建共享目录，产物目录写需求时按需创建）：
